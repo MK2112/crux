@@ -1,0 +1,9 @@
+|    Tasks     |Version|Filter|n-shot|  Metric  |   |   Value    |   |  Stderr   |
+|--------------|------:|------|-----:|----------|---|-----------:|---|----------:|
+|arc_easy      |      1|none  |     0|acc       |↑  |      0.2727|±  |     0.0091|
+|              |       |none  |     0|acc_norm  |↑  |      0.2799|±  |     0.0092|
+|hellaswag     |      1|none  |     0|acc       |↑  |      0.2591|±  |     0.0044|
+|              |       |none  |     0|acc_norm  |↑  |      0.2584|±  |     0.0044|
+|lambada_openai|      1|none  |     0|acc       |↑  |      0.0004|±  |     0.0003|
+|              |       |none  |     0|perplexity|↓  |5047772.1150|±  |449600.8438|
+|winogrande    |      1|none  |     0|acc       |↑  |      0.5051|±  |     0.0141|

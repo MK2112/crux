@@ -1,0 +1,20 @@
+{
+  "span04": {
+    "timestep": 1.0,
+    "target_mask_fraction": 0.0078,
+    "top1_acc": 0.3625,
+    "cross_entropy": 3.4973
+  },
+  "span08": {
+    "timestep": 2.0,
+    "target_mask_fraction": 0.0156,
+    "top1_acc": 0.2175,
+    "cross_entropy": 4.5959
+  },
+  "span16": {
+    "timestep": 3.0,
+    "target_mask_fraction": 0.0312,
+    "top1_acc": 0.1388,
+    "cross_entropy": 5.3335
+  }
+}

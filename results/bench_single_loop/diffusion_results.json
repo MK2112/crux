@@ -1,0 +1,26 @@
+{
+  "t07": {
+    "mask_fraction": 0.1268,
+    "masked_top1_acc": 0.5856,
+    "masked_loss": 2.1019,
+    "all_token_loss": 0.2773
+  },
+  "t15": {
+    "mask_fraction": 0.4752,
+    "masked_top1_acc": 0.4277,
+    "masked_loss": 3.1419,
+    "all_token_loss": 1.4993
+  },
+  "t23": {
+    "mask_fraction": 0.8383,
+    "masked_top1_acc": 0.1754,
+    "masked_loss": 5.1172,
+    "all_token_loss": 4.2928
+  },
+  "t31": {
+    "mask_fraction": 0.9992,
+    "masked_top1_acc": 0.0298,
+    "masked_loss": 7.1936,
+    "all_token_loss": 7.1881
+  }
+}

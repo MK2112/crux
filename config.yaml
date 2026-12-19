@@ -1,0 +1,44 @@
+data:
+  path: "data/sutra-1B"
+  dataset: "codelion/sutra-1B"
+  streaming: True
+  val_docs: 500
+  shuffle_buffer_size: 10000
+  seq_len: 512
+  batch_size: 8
+
+training:
+  output_dir: "results/light"
+  num_steps: 100000
+  learning_rate: 0.008
+  learning_rate_norm_bias: 0.0004
+  warmup_steps: 4000
+  min_lr_ratio: 0.05
+  grad_clip: 1.0
+  grad_accum_steps: 32
+  weight_decay: 0.05
+  eval_interval: 2000
+  save_interval: 10000
+  log_interval: 50
+  compile: True
+  use_amp: True
+  seed: 42
+
+model:
+  architecture: light
+  hidden_size: 384
+  intermediate_size: 768
+  num_layers: 10
+  num_heads: 8
+  dropout: 0.1
+  diffusion_steps: 32
+  snr_min: -8.0
+  snr_max: 8.0
+  use_mask_token: True
+  recursive_depth: 6
+  num_middle_loops: 12
+  span_mask_prob: 0.5
+  qk_norm: True
+  relu_squared: True
+  tied_value_skip: True
+  gradient_checkpointing: False
