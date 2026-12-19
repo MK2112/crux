@@ -12,7 +12,7 @@ We find that, for our architecture, the inner loops reduce the need for addition
 
 ## Model Variants, Sutra-1B Results
 
-We pretrained four models. All of them share the Qwen3-8B tokenizer ($V{=}151{,}669$, 58.24M embedding parameters), hidden width $D{=}384$, 8 heads, QK-RMSNorm, $\text{ReLU}^2$ FFN, stream-aligned RoPE, a cosine discrete schedule ($T{=}32$), and Polar-Express Muon + AdamW with cautious weight decay trained for 100k micro-steps on `codelion/sutra-1B` (for $\approx$410M tokens) at $L{=}512$.
+We pretrained four models. All of them share the Qwen3-8B tokenizer ($V{=}151{,}669$, 58.24M embedding parameters), hidden width $D{=}384$, 8 heads, QK-RMSNorm, $\text{ReLU}^2$ FFN, stream-aligned RoPE, a cosine discrete schedule ($T{=}32$), and Polar-Express Muon + AdamW with cautious weight decay trained for 100k micro-steps on [`codelion/sutra-1B`](https://huggingface.co/datasets/codelion/sutra-1B) (for $\approx 410 \text{M}$ tokens) at $L{=}512$.
 
 | Variant | Non-Emb / Total Params | Config ($M, R$) | Val NLL (PPL) $\downarrow$ | `t07` Top-1 / Loss | `span08` Top-1 / CE | RTX A6000 Backbone `L=512` / `L=4096` | Hugging Face Checkpoint |
 |---|---:|:---:|---:|---:|---:|---:|---|
